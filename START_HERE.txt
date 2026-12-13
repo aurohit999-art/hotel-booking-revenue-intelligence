@@ -1,0 +1,13 @@
+HOTEL BOOKING & REVENUE INTELLIGENCE - START HERE
+
+1. The notebook is hotel_booking_analysis.ipynb. Open Google Colab, choose File > Upload notebook, and upload it.
+2. Choose Runtime > Run all. When prompted, upload hotel_bookings.csv.
+3. The notebook creates the analysis tables and six charts. Monthly comparisons use 2016 only because it is the only complete calendar year in the data.
+4. The interactive dashboard is app.py. The README explains how to publish it using Streamlit Community Cloud.
+5. Read DATA_FINDINGS.md before writing your conclusions. It explains the calculations and limitations.
+
+IMPORTANT ANALYTICAL NOTES
+- The is_canceled field is 1 for both Canceled and No-Show reservation statuses. The charts therefore use the term cancellation/no-show outcome rate.
+- Completed stays are identified by reservation_status = Check-Out.
+- Estimated room revenue = ADR x total nights for completed stays. It is a proxy, not audited revenue or profit.
+- This is historical observational data; associations do not prove causation.
